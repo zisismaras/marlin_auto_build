@@ -29,9 +29,9 @@ runs:
     - uses: actions/setup-node@v2
       with:
         node-version: '16'
-    - uses: actions/setup-python@v2
+    - uses: actions/setup-python@v7
       with:
-        python-version: '3.9'
+        python-version: '3.13'
     - run: pip install -U platformio
       shell: bash
     - run: cd marlin_auto_build && npm install
